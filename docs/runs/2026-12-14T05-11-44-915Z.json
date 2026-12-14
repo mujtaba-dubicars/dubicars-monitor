@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-07T05:11:41.943Z",
+  "timestamp": "2026-12-14T05:11:44.915Z",
   "thresholds": {
     "apiMs": 600,
     "pageMs": 4000
@@ -18,81 +18,81 @@
       "endpoint": "search",
       "query": "",
       "http_status": 200,
-      "response_time_ms": 722,
+      "response_time_ms": 801,
       "result": "SLOW",
-      "detail": "722ms > 600ms"
+      "detail": "801ms > 600ms"
     },
     {
       "endpoint": "homepage",
       "query": "",
       "http_status": 200,
-      "response_time_ms": 364,
+      "response_time_ms": 402,
       "result": "PASS",
       "detail": ""
-    },
-    {
-      "endpoint": "suggestions",
-      "query": "toyota",
-      "http_status": 200,
-      "response_time_ms": 592,
-      "result": "PASS",
-      "detail": ""
-    },
-    {
-      "endpoint": "suggestions",
-      "query": "bmw",
-      "http_status": 200,
-      "response_time_ms": 8,
-      "result": "PASS",
-      "detail": "cache?(Age:3590,X-Cache:Hit from cloudfront)"
     },
     {
       "endpoint": "suggestions",
       "query": "audi",
       "http_status": 200,
-      "response_time_ms": 6,
-      "result": "PASS",
-      "detail": "cache?(Age:3590,X-Cache:Hit from cloudfront)"
-    },
-    {
-      "endpoint": "items",
-      "query": "1029317",
-      "http_status": 200,
-      "response_time_ms": 369,
-      "result": "PASS",
-      "detail": ""
-    },
-    {
-      "endpoint": "items",
-      "query": "1045538",
-      "http_status": 200,
-      "response_time_ms": 433,
-      "result": "PASS",
-      "detail": ""
-    },
-    {
-      "endpoint": "items",
-      "query": "1030704",
-      "http_status": 200,
-      "response_time_ms": 720,
+      "response_time_ms": 633,
       "result": "SLOW",
-      "detail": "720ms > 600ms"
+      "detail": "633ms > 600ms"
+    },
+    {
+      "endpoint": "suggestions",
+      "query": "bmw",
+      "http_status": 200,
+      "response_time_ms": 18,
+      "result": "PASS",
+      "detail": "cache?(Age:3596,X-Cache:Hit from cloudfront)"
+    },
+    {
+      "endpoint": "suggestions",
+      "query": "toyota",
+      "http_status": 200,
+      "response_time_ms": 508,
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "endpoint": "items",
+      "query": "1058567",
+      "http_status": 200,
+      "response_time_ms": 498,
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "endpoint": "items",
+      "query": "1048510",
+      "http_status": 200,
+      "response_time_ms": 385,
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "endpoint": "items",
+      "query": "1046204",
+      "http_status": 200,
+      "response_time_ms": 439,
+      "result": "PASS",
+      "detail": ""
     }
   ],
   "journey": [
     {
       "step": "land",
       "url": "https://www.dubicars.com/",
-      "load_time_ms": 2356,
+      "load_time_ms": 1906,
       "result": "PASS",
       "detail": "8 non-critical request(s) ignored"
     },
     {
       "step": "search",
       "url": "https://www.dubicars.com/search?q=Nissan%20Navara",
-      "load_time_ms": 4716,
+      "load_time_ms": 4770,
       "result": "SLOW",
-      "detail": "search via URL fallback (typed failed: search popup did not open); 4716ms > 4000ms; 10 non-critical request(s) ignored"
+      "detail": "search via URL fallback (typed failed: search popup did not open); 4770ms > 4000ms; 11 non-critical request(s) ignored"
     },
     {
       "step": "open_ad",
