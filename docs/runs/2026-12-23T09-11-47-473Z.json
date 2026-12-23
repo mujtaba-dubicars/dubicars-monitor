@@ -1,80 +1,80 @@
 {
-  "timestamp": "2026-12-16T09:11:57.086Z",
+  "timestamp": "2026-12-23T09:11:47.473Z",
   "thresholds": {
     "apiMs": 600,
     "pageMs": 4000
   },
   "summary": {
     "total": 11,
-    "pass": 8,
-    "slow": 2,
+    "pass": 7,
+    "slow": 3,
     "fail": 1,
     "skipped": 0,
     "netErrors": 1,
-    "issues": 3
+    "issues": 4
   },
   "api": [
     {
       "endpoint": "search",
       "query": "",
       "http_status": 200,
-      "response_time_ms": 701,
+      "response_time_ms": 742,
       "result": "SLOW",
-      "detail": "701ms > 600ms"
+      "detail": "742ms > 600ms"
     },
     {
       "endpoint": "homepage",
       "query": "",
       "http_status": 200,
-      "response_time_ms": 349,
+      "response_time_ms": 325,
       "result": "PASS",
       "detail": ""
     },
     {
       "endpoint": "suggestions",
-      "query": "bmw",
+      "query": "byd",
       "http_status": 200,
-      "response_time_ms": 198,
-      "result": "PASS",
-      "detail": "cache?(Age:3610,X-Cache:Hit from cloudfront)"
+      "response_time_ms": 612,
+      "result": "SLOW",
+      "detail": "612ms > 600ms"
     },
     {
       "endpoint": "suggestions",
-      "query": "toyota",
+      "query": "nissan",
       "http_status": 200,
-      "response_time_ms": 162,
+      "response_time_ms": 529,
       "result": "PASS",
-      "detail": "cache?(Age:3610,X-Cache:Hit from cloudfront)"
+      "detail": ""
     },
     {
       "endpoint": "suggestions",
-      "query": "mercedes",
+      "query": "audi",
       "http_status": 200,
-      "response_time_ms": 372,
+      "response_time_ms": 159,
+      "result": "PASS",
+      "detail": "cache?(Age:3604,X-Cache:Hit from cloudfront)"
+    },
+    {
+      "endpoint": "items",
+      "query": "986981",
+      "http_status": 200,
+      "response_time_ms": 427,
       "result": "PASS",
       "detail": ""
     },
     {
       "endpoint": "items",
-      "query": "938601",
+      "query": "1052395",
       "http_status": 200,
-      "response_time_ms": 416,
+      "response_time_ms": 432,
       "result": "PASS",
       "detail": ""
     },
     {
       "endpoint": "items",
-      "query": "1054300",
+      "query": "1014774",
       "http_status": 200,
-      "response_time_ms": 414,
-      "result": "PASS",
-      "detail": ""
-    },
-    {
-      "endpoint": "items",
-      "query": "1061016",
-      "http_status": 200,
-      "response_time_ms": 392,
+      "response_time_ms": 443,
       "result": "PASS",
       "detail": ""
     }
@@ -83,21 +83,21 @@
     {
       "step": "land",
       "url": "https://www.dubicars.com/",
-      "load_time_ms": 1556,
+      "load_time_ms": 1794,
       "result": "PASS",
       "detail": "8 non-critical request(s) ignored"
     },
     {
       "step": "search",
       "url": "https://www.dubicars.com/search?q=Nissan%20Navara",
-      "load_time_ms": 4740,
+      "load_time_ms": 5386,
       "result": "SLOW",
-      "detail": "search via URL fallback (typed failed: search popup did not open); 4740ms > 4000ms; 10 non-critical request(s) ignored"
+      "detail": "search via URL fallback (typed failed: search popup did not open); 5386ms > 4000ms; 10 non-critical request(s) ignored"
     },
     {
       "step": "open_ad",
       "url": "https://www.dubicars.com/2023-toyota-land-cruiser-toyota-landcruiser-gxr-v6-full-option-petrol-lhd-40l-1029177.html",
-      "load_time_ms": 230,
+      "load_time_ms": 433,
       "result": "FAIL",
       "detail": "1 network request(s) failed; 2 non-critical request(s) ignored"
     }
